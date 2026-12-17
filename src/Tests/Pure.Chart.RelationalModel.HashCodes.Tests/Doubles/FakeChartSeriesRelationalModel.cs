@@ -10,5 +10,6 @@ internal sealed record FakeChartSeriesRelationalModel(
     IString Legend,
     IString XAxisSource,
     IString YAxisSource,
-    IString LineType
+    IString LineType,
+    IString Color
 ) : IChartSeriesRelationalModel;

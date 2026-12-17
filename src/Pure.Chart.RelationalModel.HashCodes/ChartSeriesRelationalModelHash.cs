@@ -41,6 +41,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
 
     private readonly IDeterminedHash _lineTypeHash;
 
+    private readonly IDeterminedHash _colorHash;
+
     public ChartSeriesRelationalModelHash(IChartSeriesRelationalModel model)
         : this(
             model.Id,
@@ -48,7 +50,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             model.Legend,
             model.XAxisSource,
             model.YAxisSource,
-            model.LineType
+            model.LineType,
+            model.Color
         )
     { }
 
@@ -58,7 +61,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -66,7 +70,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -76,7 +81,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -84,7 +90,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -94,7 +101,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -102,7 +110,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -112,7 +121,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -120,7 +130,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSource,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -130,7 +141,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -138,7 +150,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -148,7 +161,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -156,7 +170,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSourceHash,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -166,7 +181,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -174,7 +190,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSource,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -184,7 +201,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -192,7 +210,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -202,7 +221,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -210,7 +230,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSourceHash,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -220,7 +241,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -228,7 +250,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSourceHash,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -238,7 +261,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -246,7 +270,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSourceHash,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -256,7 +281,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -264,7 +290,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -274,7 +301,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -282,7 +310,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -292,7 +321,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -300,7 +330,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             new DeterminedHash(legend),
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -310,7 +341,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -318,7 +350,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSource,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -328,7 +361,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -336,7 +370,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSource,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -346,7 +381,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -354,7 +390,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -364,7 +401,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -372,7 +410,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSource,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -382,7 +421,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -390,7 +430,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSource,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -400,7 +441,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -408,7 +450,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -418,7 +461,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -426,7 +470,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -436,7 +481,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -444,7 +490,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSourceHash,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -454,7 +501,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -462,7 +510,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             new DeterminedHash(legend),
             xAxisSourceHash,
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -472,7 +521,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -480,7 +530,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -490,7 +541,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -498,7 +550,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             new DeterminedHash(legend),
             xAxisSource,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -508,7 +561,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -516,7 +570,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSourceHash,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -526,7 +581,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -534,7 +590,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -544,7 +601,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -552,7 +610,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -562,7 +621,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -570,7 +630,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             new DeterminedHash(xAxisSource),
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -580,7 +641,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -588,7 +650,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -598,7 +661,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -606,7 +670,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             new DeterminedHash(legend),
             xAxisSourceHash,
             yAxisSourceHash,
-            lineType
+            lineType,
+            color
         )
     { }
 
@@ -616,7 +681,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IString lineType
+        IString lineType,
+        IString color
     )
         : this(
             idHash,
@@ -624,7 +690,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             yAxisSourceHash,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         )
     { }
 
@@ -634,7 +701,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IString yAxisSource,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -642,7 +710,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSource,
             yAxisSource,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -652,159 +721,177 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IString yAxisSource,
-        IDeterminedHash lineTypeHash
-    )
-        : this(
-            idHash,
-            new DeterminedHash(chartId),
-            legend,
-            xAxisSource,
-            yAxisSource,
-            lineTypeHash
-        )
-    { }
-
-    public ChartSeriesRelationalModelHash(
-        IGuid id,
-        IDeterminedHash chartIdHash,
-        IString legend,
-        IString xAxisSource,
-        IString yAxisSource,
-        IDeterminedHash lineTypeHash
-    )
-        : this(
-            new DeterminedHash(id),
-            chartIdHash,
-            legend,
-            xAxisSource,
-            yAxisSource,
-            lineTypeHash
-        )
-    { }
-
-    public ChartSeriesRelationalModelHash(
-        IGuid id,
-        IGuid chartId,
-        IString legend,
-        IString xAxisSource,
-        IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
-    )
-        : this(
-            new DeterminedHash(id),
-            chartId,
-            legend,
-            xAxisSource,
-            yAxisSourceHash,
-            lineTypeHash
-        )
-    { }
-
-    public ChartSeriesRelationalModelHash(
-        IGuid id,
-        IGuid chartId,
-        IDeterminedHash legendHash,
-        IString xAxisSource,
-        IString yAxisSource,
-        IDeterminedHash lineTypeHash
-    )
-        : this(
-            new DeterminedHash(id),
-            chartId,
-            legendHash,
-            xAxisSource,
-            yAxisSource,
-            lineTypeHash
-        )
-    { }
-
-    public ChartSeriesRelationalModelHash(
-        IGuid id,
-        IGuid chartId,
-        IString legend,
-        IDeterminedHash xAxisSourceHash,
-        IString yAxisSource,
-        IDeterminedHash lineTypeHash
-    )
-        : this(
-            new DeterminedHash(id),
-            chartId,
-            legend,
-            xAxisSourceHash,
-            yAxisSource,
-            lineTypeHash
-        )
-    { }
-
-    public ChartSeriesRelationalModelHash(
-        IGuid id,
-        IGuid chartId,
-        IDeterminedHash legendHash,
-        IString xAxisSource,
-        IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
-    )
-        : this(
-            new DeterminedHash(id),
-            chartId,
-            legendHash,
-            xAxisSource,
-            yAxisSourceHash,
-            lineTypeHash
-        )
-    { }
-
-    public ChartSeriesRelationalModelHash(
-        IGuid id,
-        IGuid chartId,
-        IDeterminedHash legendHash,
-        IDeterminedHash xAxisSourceHash,
-        IString yAxisSource,
-        IDeterminedHash lineTypeHash
-    )
-        : this(
-            new DeterminedHash(id),
-            chartId,
-            legendHash,
-            xAxisSourceHash,
-            yAxisSource,
-            lineTypeHash
-        )
-    { }
-
-    public ChartSeriesRelationalModelHash(
-        IGuid id,
-        IDeterminedHash chartIdHash,
-        IString legend,
-        IDeterminedHash xAxisSourceHash,
-        IString yAxisSource,
-        IDeterminedHash lineTypeHash
-    )
-        : this(
-            new DeterminedHash(id),
-            chartIdHash,
-            legend,
-            xAxisSourceHash,
-            yAxisSource,
-            lineTypeHash
-        )
-    { }
-
-    public ChartSeriesRelationalModelHash(
-        IDeterminedHash idHash,
-        IGuid chartId,
-        IString legend,
-        IDeterminedHash xAxisSourceHash,
-        IString yAxisSource,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
             new DeterminedHash(chartId),
             legend,
+            xAxisSource,
+            yAxisSource,
+            lineTypeHash,
+            color
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IString xAxisSource,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IString color
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineTypeHash,
+            color
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IString legend,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IString color
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSourceHash,
+            lineTypeHash,
+            color
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IString color
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legendHash,
+            xAxisSource,
+            yAxisSource,
+            lineTypeHash,
+            color
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IString color
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legend,
             xAxisSourceHash,
             yAxisSource,
-            lineTypeHash
+            lineTypeHash,
+            color
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IString color
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legendHash,
+            xAxisSource,
+            yAxisSourceHash,
+            lineTypeHash,
+            color
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IString color
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legendHash,
+            xAxisSourceHash,
+            yAxisSource,
+            lineTypeHash,
+            color
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IString color
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legend,
+            xAxisSourceHash,
+            yAxisSource,
+            lineTypeHash,
+            color
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IString color
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSourceHash,
+            yAxisSource,
+            lineTypeHash,
+            color
         )
     { }
 
@@ -814,7 +901,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -822,7 +910,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSourceHash,
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -832,7 +921,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IString yAxisSource,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -840,7 +930,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSource,
             yAxisSource,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -850,7 +941,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IString yAxisSource,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -858,7 +950,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSource,
             yAxisSource,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -868,7 +961,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IString yAxisSource,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -876,7 +970,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             new DeterminedHash(legend),
             xAxisSource,
             yAxisSource,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -886,7 +981,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -894,7 +990,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSource,
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -904,7 +1001,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -912,7 +1010,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSource,
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -922,7 +1021,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -930,7 +1030,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -940,7 +1041,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -948,7 +1050,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSource,
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -958,7 +1061,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -966,7 +1070,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSource,
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -976,7 +1081,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IString yAxisSource,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -984,7 +1090,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             yAxisSource,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -994,7 +1101,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IString yAxisSource,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -1002,7 +1110,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             yAxisSource,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -1012,7 +1121,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -1020,7 +1130,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSourceHash,
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -1030,7 +1141,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IString yAxisSource,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -1038,7 +1150,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             new DeterminedHash(legend),
             xAxisSourceHash,
             yAxisSource,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -1048,7 +1161,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IString yAxisSource,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -1056,7 +1170,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -1066,7 +1181,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -1074,7 +1190,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             new DeterminedHash(legend),
             xAxisSource,
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -1084,7 +1201,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -1092,7 +1210,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legend,
             xAxisSourceHash,
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -1102,7 +1221,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -1110,7 +1230,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -1120,7 +1241,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IString yAxisSource,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -1128,7 +1250,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             new DeterminedHash(yAxisSource),
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -1138,7 +1261,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IString xAxisSource,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -1146,7 +1270,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             new DeterminedHash(xAxisSource),
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -1156,7 +1281,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             new DeterminedHash(id),
@@ -1164,7 +1290,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             legendHash,
             xAxisSourceHash,
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -1174,7 +1301,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IString legend,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
     )
         : this(
             idHash,
@@ -1182,7 +1310,8 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
             new DeterminedHash(legend),
             xAxisSourceHash,
             yAxisSourceHash,
-            lineTypeHash
+            lineTypeHash,
+            color
         )
     { }
 
@@ -1192,7 +1321,1288 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         IDeterminedHash legendHash,
         IDeterminedHash xAxisSourceHash,
         IDeterminedHash yAxisSourceHash,
-        IDeterminedHash lineTypeHash
+        IDeterminedHash lineTypeHash,
+        IString color
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            legendHash,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineTypeHash,
+            new DeterminedHash(color)
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IString legend,
+        IString xAxisSource,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IString legend,
+        IString xAxisSource,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IString xAxisSource,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IString legend,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legendHash,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSourceHash,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legendHash,
+            xAxisSource,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legendHash,
+            xAxisSourceHash,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legend,
+            xAxisSourceHash,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSourceHash,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legendHash,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legendHash,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IString xAxisSource,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            new DeterminedHash(legend),
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IString legend,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSource,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legend,
+            xAxisSource,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legendHash,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legendHash,
+            xAxisSource,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legendHash,
+            xAxisSource,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legendHash,
+            xAxisSourceHash,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legendHash,
+            xAxisSourceHash,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            new DeterminedHash(legend),
+            xAxisSourceHash,
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            legendHash,
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            new DeterminedHash(legend),
+            xAxisSource,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legend,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legendHash,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            legendHash,
+            xAxisSourceHash,
+            new DeterminedHash(yAxisSource),
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            legendHash,
+            new DeterminedHash(xAxisSource),
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legendHash,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            new DeterminedHash(legend),
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineType,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IString lineType,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            legendHash,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            new DeterminedHash(lineType),
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IString legend,
+        IString xAxisSource,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IString legend,
+        IString xAxisSource,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IString xAxisSource,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IString legend,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legendHash,
+            xAxisSource,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSourceHash,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legendHash,
+            xAxisSource,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legendHash,
+            xAxisSourceHash,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legend,
+            xAxisSourceHash,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSourceHash,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legendHash,
+            xAxisSource,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legendHash,
+            xAxisSource,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IString xAxisSource,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            new DeterminedHash(legend),
+            xAxisSource,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IString legend,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSource,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legend,
+            xAxisSource,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartId,
+            legendHash,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legendHash,
+            xAxisSource,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legendHash,
+            xAxisSource,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legendHash,
+            xAxisSourceHash,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legendHash,
+            xAxisSourceHash,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            new DeterminedHash(legend),
+            xAxisSourceHash,
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            legendHash,
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            new DeterminedHash(legend),
+            xAxisSource,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legend,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid chartId,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            new DeterminedHash(chartId),
+            legendHash,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IString yAxisSource,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            legendHash,
+            xAxisSourceHash,
+            new DeterminedHash(yAxisSource),
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IString xAxisSource,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            legendHash,
+            new DeterminedHash(xAxisSource),
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IGuid id,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            new DeterminedHash(id),
+            chartIdHash,
+            legendHash,
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IString legend,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
+    )
+        : this(
+            idHash,
+            chartIdHash,
+            new DeterminedHash(legend),
+            xAxisSourceHash,
+            yAxisSourceHash,
+            lineTypeHash,
+            colorHash
+        )
+    { }
+
+    public ChartSeriesRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash chartIdHash,
+        IDeterminedHash legendHash,
+        IDeterminedHash xAxisSourceHash,
+        IDeterminedHash yAxisSourceHash,
+        IDeterminedHash lineTypeHash,
+        IDeterminedHash colorHash
     )
     {
         _idHash = idHash;
@@ -1201,6 +2611,7 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
         _xAxisSourceHash = xAxisSourceHash;
         _yAxisSourceHash = yAxisSourceHash;
         _lineTypeHash = lineTypeHash;
+        _colorHash = colorHash;
     }
 
     public IEnumerator<byte> GetEnumerator()
@@ -1213,6 +2624,7 @@ public sealed record ChartSeriesRelationalModelHash : IDeterminedHash
                 .Concat(_xAxisSourceHash)
                 .Concat(_yAxisSourceHash)
                 .Concat(_lineTypeHash)
+                .Concat(_colorHash)
         ).GetEnumerator();
     }
 
