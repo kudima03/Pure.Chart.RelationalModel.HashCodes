@@ -41,6 +41,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -48,7 +49,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -68,6 +70,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -75,7 +78,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -87,7 +91,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -102,6 +107,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -109,7 +115,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -121,7 +128,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -136,6 +144,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -143,7 +152,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -155,7 +165,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -170,6 +181,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -177,7 +189,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -189,7 +202,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -204,6 +218,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -211,7 +226,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -223,7 +239,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -238,6 +255,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -245,7 +263,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -257,7 +276,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -272,6 +292,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -279,7 +300,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -291,7 +313,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -306,6 +329,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -313,7 +337,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -325,7 +350,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -340,6 +366,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -347,7 +374,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -359,7 +387,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -374,6 +403,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -381,7 +411,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -393,7 +424,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -408,6 +440,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -415,7 +448,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -427,7 +461,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -442,6 +477,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -449,7 +485,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -461,7 +498,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -476,6 +514,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -483,7 +522,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -495,7 +535,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -510,6 +551,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -517,7 +559,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -529,7 +572,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -544,6 +588,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -551,7 +596,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -563,7 +609,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -578,6 +625,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -585,7 +633,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -597,7 +646,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -612,6 +662,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -619,7 +670,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -631,7 +683,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -646,6 +699,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -653,7 +707,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -665,7 +720,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -680,6 +736,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -687,7 +744,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -699,7 +757,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -714,6 +773,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -721,7 +781,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -733,7 +794,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -748,6 +810,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -755,7 +818,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -767,7 +831,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -782,6 +847,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -789,7 +855,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -801,7 +868,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -816,6 +884,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -823,7 +892,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -835,7 +905,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -850,6 +921,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -857,7 +929,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -869,7 +942,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -884,6 +958,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -891,7 +966,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -903,7 +979,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -918,6 +995,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -925,7 +1003,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -937,7 +1016,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -952,6 +1032,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -959,7 +1040,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -971,7 +1053,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -986,6 +1069,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -993,7 +1077,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1005,7 +1090,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1020,6 +1106,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1027,7 +1114,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1039,7 +1127,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1054,6 +1143,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1061,7 +1151,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1073,7 +1164,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1088,6 +1180,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1095,7 +1188,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1107,7 +1201,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1122,6 +1217,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1129,7 +1225,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1141,7 +1238,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            lineType
+            lineType,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1156,6 +1254,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1163,7 +1262,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1175,7 +1275,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1190,6 +1291,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1197,7 +1299,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1209,7 +1312,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1224,6 +1328,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1231,7 +1336,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1243,7 +1349,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1258,6 +1365,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1265,7 +1373,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1277,7 +1386,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1292,6 +1402,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1299,7 +1410,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1311,7 +1423,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1326,6 +1439,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1333,7 +1447,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1345,7 +1460,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1360,6 +1476,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1367,7 +1484,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1379,7 +1497,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1394,6 +1513,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1401,7 +1521,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1413,7 +1534,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1428,6 +1550,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1435,7 +1558,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1447,7 +1571,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1462,6 +1587,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1469,7 +1595,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1481,7 +1608,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1496,6 +1624,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1503,7 +1632,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1515,7 +1645,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1530,6 +1661,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1537,7 +1669,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1549,7 +1682,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1564,6 +1698,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1571,7 +1706,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1583,7 +1719,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1598,6 +1735,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1605,7 +1743,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1617,7 +1756,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1632,6 +1772,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1639,7 +1780,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1651,7 +1793,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1666,6 +1809,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1673,7 +1817,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1685,7 +1830,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             yAxisSource,
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1700,6 +1846,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1707,7 +1854,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1719,7 +1867,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1734,6 +1883,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1741,7 +1891,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1753,7 +1904,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1768,6 +1920,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1775,7 +1928,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1787,7 +1941,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1802,6 +1957,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1809,7 +1965,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1821,7 +1978,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1836,6 +1994,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1843,7 +2002,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1855,7 +2015,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1870,6 +2031,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1877,7 +2039,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1889,7 +2052,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1904,6 +2068,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1911,7 +2076,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1923,7 +2089,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1938,6 +2105,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1945,7 +2113,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1957,7 +2126,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             xAxisSource,
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -1972,6 +2142,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -1979,7 +2150,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -1991,7 +2163,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -2006,6 +2179,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -2013,7 +2187,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -2025,7 +2200,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -2040,6 +2216,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -2047,7 +2224,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -2059,7 +2237,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -2074,6 +2253,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -2081,7 +2261,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -2093,7 +2274,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -2108,6 +2290,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -2115,7 +2298,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -2127,7 +2311,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -2142,6 +2327,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -2149,7 +2335,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -2161,7 +2348,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -2176,6 +2364,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -2183,7 +2372,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -2195,7 +2385,2376 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            color
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashLegendHashXAxisSourceHashYAxisSourceHashLineTypeHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            color
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromLegendHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            new DeterminedHash(legend),
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashLegendHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            new DeterminedHash(legend),
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashLegendHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashLegendHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromXAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            legend,
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashXAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashXAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            legend,
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashXAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            legend,
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromLegendHashXAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashLegendHashXAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashLegendHashXAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashLegendHashXAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromLegendHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            new DeterminedHash(legend),
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashLegendHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            new DeterminedHash(legend),
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashLegendHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashLegendHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromXAxisSourceHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            legend,
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashXAxisSourceHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashXAxisSourceHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            legend,
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashXAxisSourceHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            legend,
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromLegendHashXAxisSourceHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashLegendHashXAxisSourceHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashLegendHashXAxisSourceHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashLegendHashXAxisSourceHashYAxisSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            lineType,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSource,
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSource,
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromLegendHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            new DeterminedHash(legend),
+            xAxisSource,
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashLegendHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            new DeterminedHash(legend),
+            xAxisSource,
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashLegendHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            xAxisSource,
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashLegendHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            xAxisSource,
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromXAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            legend,
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashXAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashXAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            legend,
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashXAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            legend,
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromLegendHashXAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashLegendHashXAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashLegendHashXAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashLegendHashXAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            yAxisSource,
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            legend,
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromLegendHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            new DeterminedHash(legend),
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashLegendHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            new DeterminedHash(legend),
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashLegendHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashLegendHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            xAxisSource,
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromXAxisSourceHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            legend,
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashXAxisSourceHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            legend,
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashXAxisSourceHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            legend,
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashChartIdHashXAxisSourceHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(chartId),
+            legend,
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromLegendHashXAxisSourceHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            chartId,
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashLegendHashXAxisSourceHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            chartId,
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromChartIdHashLegendHashXAxisSourceHashYAxisSourceHashLineTypeHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+        IString color = new RandomString();
+
+        IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            color
+        );
+
+        ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
+            model
+        );
+        ChartSeriesRelationalModelHash actual = new ChartSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(chartId),
+            new DeterminedHash(legend),
+            new DeterminedHash(xAxisSource),
+            new DeterminedHash(yAxisSource),
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -2210,6 +4769,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -2217,7 +4777,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         ChartSeriesRelationalModelHash expected = new ChartSeriesRelationalModelHash(
@@ -2229,7 +4790,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             new DeterminedHash(legend),
             new DeterminedHash(xAxisSource),
             new DeterminedHash(yAxisSource),
-            new DeterminedHash(lineType)
+            new DeterminedHash(lineType),
+            new DeterminedHash(color)
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -2244,6 +4806,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -2251,7 +4814,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         IEnumerable hashEnumerable = new ChartSeriesRelationalModelHash(model);
@@ -2264,6 +4828,7 @@ public sealed record ChartSeriesRelationalModelHashTests
                 .Concat(new DeterminedHash(xAxisSource))
                 .Concat(new DeterminedHash(yAxisSource))
                 .Concat(new DeterminedHash(lineType))
+                .Concat(new DeterminedHash(color))
         ).GetEnumerator();
 
         bool equal = true;
@@ -2290,6 +4855,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
         IString lineType = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel model = new FakeChartSeriesRelationalModel(
             id,
@@ -2297,7 +4863,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            lineType
+            lineType,
+            color
         );
 
         IEnumerable<byte> expectedHash = new DeterminedHash(
@@ -2308,6 +4875,7 @@ public sealed record ChartSeriesRelationalModelHashTests
                 .Concat(new DeterminedHash(xAxisSource))
                 .Concat(new DeterminedHash(yAxisSource))
                 .Concat(new DeterminedHash(lineType))
+                .Concat(new DeterminedHash(color))
         );
 
         Assert.Equal(expectedHash, new ChartSeriesRelationalModelHash(model));
@@ -2321,6 +4889,7 @@ public sealed record ChartSeriesRelationalModelHashTests
         IString legend = new RandomString();
         IString xAxisSource = new RandomString();
         IString yAxisSource = new RandomString();
+        IString color = new RandomString();
 
         IChartSeriesRelationalModel solid = new FakeChartSeriesRelationalModel(
             id,
@@ -2328,7 +4897,8 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            new String("solid")
+            new String("solid"),
+            color
         );
 
         IChartSeriesRelationalModel dashed = new FakeChartSeriesRelationalModel(
@@ -2337,12 +4907,83 @@ public sealed record ChartSeriesRelationalModelHashTests
             legend,
             xAxisSource,
             yAxisSource,
-            new String("dashed")
+            new String("dashed"),
+            color
         );
 
         Assert.False(
             new ChartSeriesRelationalModelHash(solid).SequenceEqual(
                 new ChartSeriesRelationalModelHash(dashed)
+            )
+        );
+    }
+
+    [Fact]
+    public void ProduceDifferentHashesForDifferentColors()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+
+        IChartSeriesRelationalModel red = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            new String("#FF0000")
+        );
+
+        IChartSeriesRelationalModel blue = new FakeChartSeriesRelationalModel(
+            id,
+            chartId,
+            legend,
+            xAxisSource,
+            yAxisSource,
+            lineType,
+            new String("#0000FF")
+        );
+
+        Assert.False(
+            new ChartSeriesRelationalModelHash(red).SequenceEqual(
+                new ChartSeriesRelationalModelHash(blue)
+            )
+        );
+    }
+
+    [Fact]
+    public void ProduceDifferentHashesForDifferentColorHashes()
+    {
+        IGuid id = new Guid();
+        IGuid chartId = new Guid();
+        IString legend = new RandomString();
+        IString xAxisSource = new RandomString();
+        IString yAxisSource = new RandomString();
+        IString lineType = new RandomString();
+
+        Assert.False(
+            new ChartSeriesRelationalModelHash(
+                id,
+                chartId,
+                legend,
+                xAxisSource,
+                yAxisSource,
+                lineType,
+                new DeterminedHash(new String("#FF0000"))
+            ).SequenceEqual(
+                new ChartSeriesRelationalModelHash(
+                    id,
+                    chartId,
+                    legend,
+                    xAxisSource,
+                    yAxisSource,
+                    lineType,
+                    new DeterminedHash(new String("#0000FF"))
+                )
             )
         );
     }
