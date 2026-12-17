@@ -6,6 +6,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.1.0-preview.4.0.0] — 2026-12-17
+
+### Changed
+
+- **`ChartSeriesRelationalModelHash`** now includes `Color` (a `#RRGGBB` hex
+  string) in its hash, after `LineType`. Every field constructor takes a
+  seventh `color` / `colorHash` argument, and the 6-argument overloads were
+  removed. Hashes differ from previous versions. Requires
+  `Pure.Chart.RelationalModel.Abstractions` 0.1.0-preview.8.0.0.
+
 ## [0.1.0-preview.3.1.0] — 2026-11-11
 
 ### Added
