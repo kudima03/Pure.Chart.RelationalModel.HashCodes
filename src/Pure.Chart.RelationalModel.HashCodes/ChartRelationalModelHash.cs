@@ -1170,4 +1170,19 @@ public sealed record ChartRelationalModelHash : IDeterminedHash
     {
         return GetEnumerator();
     }
+
+    public bool Equals(ChartRelationalModelHash? other)
+    {
+        throw new NotSupportedException();
+    }
+
+    public override int GetHashCode()
+    {
+        throw new NotSupportedException();
+    }
+
+    public override string ToString()
+    {
+        throw new NotSupportedException();
+    }
 }

@@ -62,4 +62,19 @@ public sealed record ChartTypeRelationalModelHash : IDeterminedHash
     {
         return GetEnumerator();
     }
+
+    public bool Equals(ChartTypeRelationalModelHash? other)
+    {
+        throw new NotSupportedException();
+    }
+
+    public override int GetHashCode()
+    {
+        throw new NotSupportedException();
+    }
+
+    public override string ToString()
+    {
+        throw new NotSupportedException();
+    }
 }

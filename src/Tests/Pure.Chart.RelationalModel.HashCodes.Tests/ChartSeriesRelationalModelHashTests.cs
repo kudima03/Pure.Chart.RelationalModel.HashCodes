@@ -4987,4 +4987,78 @@ public sealed record ChartSeriesRelationalModelHashTests
             )
         );
     }
+
+    [Fact]
+    public void ThrowExceptionOnEquals()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new ChartSeriesRelationalModelHash(
+                new Guid(),
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString()
+            ).Equals(
+                new ChartSeriesRelationalModelHash(
+                    new Guid(),
+                    new Guid(),
+                    new RandomString(),
+                    new RandomString(),
+                    new RandomString(),
+                    new RandomString(),
+                    new RandomString()
+                )
+            )
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnEqualsWithAnotherType()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new ChartSeriesRelationalModelHash(
+                new Guid(),
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString()
+            ).Equals(new object())
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnGetHashCode()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new ChartSeriesRelationalModelHash(
+                new Guid(),
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString()
+            ).GetHashCode()
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnToString()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new ChartSeriesRelationalModelHash(
+                new Guid(),
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString()
+            ).ToString()
+        );
+    }
 }
