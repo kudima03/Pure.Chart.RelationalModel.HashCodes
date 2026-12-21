@@ -24,6 +24,8 @@ Each field can independently be supplied either as a raw primitive (`IGuid` / `I
 
 All types are in the `Pure.Chart.RelationalModel.HashCodes` namespace.
 
+`Equals`, `GetHashCode` and `ToString` throw `NotSupportedException` on every type. Compare hashes by their bytes, for example with `SequenceEqual`.
+
 ## Design Principles
 
 - **Deterministic** — identical inputs always produce identical byte sequences.
@@ -34,7 +36,7 @@ All types are in the `Pure.Chart.RelationalModel.HashCodes` namespace.
 ## Dependencies
 
 - [`Pure.Chart.RelationalModel.Abstractions`](https://github.com/kudima03/Pure.Chart.RelationalModel.Abstractions/tree/0.1.0-preview.8.0.0) — interfaces for chart relational model entities (`IChartRelationalModel`, `IChartTypeRelationalModel`, `IAxisRelationalModel`, `IChartSeriesRelationalModel`)
-- [`Pure.HashCodes`](https://github.com/kudima03/Pure.HashCodes/tree/2.1.0) — core `DeterminedHash` implementation that wraps `IGuid` / `IString` primitives into enumerable byte sequences
+- [`Pure.HashCodes`](https://github.com/kudima03/Pure.HashCodes/tree/3.0.0) — core `DeterminedHash` implementation that wraps `IGuid` / `IString` primitives into enumerable byte sequences
 
 ## Target Frameworks
 
