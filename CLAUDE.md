@@ -31,6 +31,8 @@ This is an **implementation library** — four `sealed record` types, no interfa
 
 **Hashing pattern:** Each type holds a hard-coded 16-byte `TypePrefix` (a static readonly field) that is prepended to the concatenated field hashes before the final `DeterminedHash` is produced. This guarantees no cross-type hash collisions.
 
+**Throwing members:** every type overrides `Equals`, `GetHashCode` and `ToString` with `throw new NotSupportedException()`, as in Pure.Primitives; hashes are compared by their bytes (`SequenceEqual`).
+
 **Composable overloads:** Every field can independently be supplied as either a raw primitive (`IGuid` / `IString`) or a pre-computed `IDeterminedHash`. The constructors form an exhaustive combinatorial overload set; the innermost constructor (all `IDeterminedHash` arguments) is the canonical one — all others delegate into it via `new DeterminedHash(rawValue)`.
 
 **Dependencies:**

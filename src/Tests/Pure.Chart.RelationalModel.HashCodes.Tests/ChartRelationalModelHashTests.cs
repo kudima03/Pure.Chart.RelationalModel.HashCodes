@@ -2180,4 +2180,73 @@ public sealed record ChartRelationalModelHashTests
 
         Assert.Equal(expectedHash, new ChartRelationalModelHash(model));
     }
+
+    [Fact]
+    public void ThrowExceptionOnEquals()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new ChartRelationalModelHash(
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new Guid(),
+                new Guid(),
+                new Guid()
+            ).Equals(
+                new ChartRelationalModelHash(
+                    new Guid(),
+                    new RandomString(),
+                    new RandomString(),
+                    new Guid(),
+                    new Guid(),
+                    new Guid()
+                )
+            )
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnEqualsWithAnotherType()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new ChartRelationalModelHash(
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new Guid(),
+                new Guid(),
+                new Guid()
+            ).Equals(new object())
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnGetHashCode()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new ChartRelationalModelHash(
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new Guid(),
+                new Guid(),
+                new Guid()
+            ).GetHashCode()
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnToString()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new ChartRelationalModelHash(
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new Guid(),
+                new Guid(),
+                new Guid()
+            ).ToString()
+        );
+    }
 }
